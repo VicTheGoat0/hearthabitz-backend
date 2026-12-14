@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: hearthabitz-postgres
+    ports:
+      - "5432:5432"
+    # WARNING: These are development credentials only!
+    # NEVER use this docker-compose.yml in production.
+    # Use managed database services with strong credentials and network isolation.
+    environment:
+      POSTGRES_DB: hearthabitz_dev
+      POSTGRES_USER: hearthabitz_dev
+      POSTGRES_PASSWORD: dev_secure_password_change_in_production
+    volumes:
+      - ./.postgres:/var/lib/postgresql/data

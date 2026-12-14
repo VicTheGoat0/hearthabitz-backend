@@ -1,0 +1,28 @@
+{
+  "name": "hearthabitz-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "verify": "./verify_backend.sh",
+    "db:reset": "node ./scripts/db-reset.js",
+    "db:logs": "node ./scripts/db-logs.js",
+    "db:inspect": "node ./scripts/inspect-data.js",
+    "db:inspect:users": "node ./scripts/inspect-users.js",
+    "db:inspect:schema": "node ./scripts/inspect-schema.js",
+    "db:fix:constraint": "node ./scripts/fix-constraint.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^17.2.3",
+    "express-rate-limit": "^8.2.1",
+    "express": "^4.18.2",
+    "helmet": "^8.1.0",
+    "joi": "^17.9.0",
+    "pg": "^8.10.0",
+    "speakeasy": "^2.0.0",
+    "uuid": "^9.0.0"
+  }
+}
